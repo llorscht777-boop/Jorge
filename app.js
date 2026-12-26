@@ -10,7 +10,7 @@ function actualizar() {
     fila.querySelector('button').disabled = partidas.childElementCount === 1;
   }
 
-  const tasa = document.querySelector('#iva').valueAsNumber;
+  const tasa = document.querySelector('#igv').valueAsNumber;
   const impuesto = Math.round(subtotal * tasa / 100);
   const valido = !formulario.querySelector('input[type=number]:invalid');
   const importes = { subtotal, impuesto, total: subtotal + impuesto };
