@@ -1,6 +1,6 @@
 # Prisma · Cotizador comercial
 
-Aplicación estática en español para preparar e imprimir cotizaciones en pesos mexicanos.
+Aplicación estática en español para preparar e imprimir cotizaciones en soles peruanos (PEN).
 Los datos solo viven en la página actual. Al recargar se restaura el ejemplo.
 
 ## Ejecutar en local
@@ -16,8 +16,8 @@ También puedes abrir index.html directamente. No hay dependencias ni compilaci�
 
 ## Probar el ejemplo
 
-1. Comprueba que el diseño ($4,500) y las cinco plantillas ($300 cada una) suman $6,000. El IVA de ejemplo del 16 % añade $960 y el total es $6,960 MXN.
-2. Cambia el IVA a 0 y agrega una unidad de «Revisión» por $250. El total debe ser $6,250. Elimina esa fila para volver a $6,000.
+1. Completa la dirección opcional del cliente. Comprueba que el diseño (S/ 4,500) y las cinco plantillas (S/ 300 cada una) suman S/ 6,000. El IVA de ejemplo del 16 % añade S/ 960 y el total es S/ 6,960.
+2. Cambia el IVA a 0 y agrega una unidad de «Revisión» por S/ 250. El total debe ser S/ 6,250. Elimina esa fila para volver a S/ 6,000.
 3. Introduce una cantidad negativa y comprueba que se bloquea la impresión. Corrige la cantidad y pulsa **Imprimir cotización**. En el diálogo puedes guardar como PDF si tu navegador lo permite.
 
 Para personalizar el ejemplo, edita las llamadas a `agregar` al final de app.js y el cliente y la tasa inicial en index.html. Verifica la tasa aplicable antes de emitir una cotización.

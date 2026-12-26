@@ -1,6 +1,6 @@
 const formulario = document.querySelector('form');
 const partidas = document.querySelector('#partidas');
-const moneda = new Intl.NumberFormat('es-MX', { style: 'currency', currency: 'MXN' });
+const moneda = new Intl.NumberFormat('es-PE', { style: 'currency', currency: 'PEN' });
 
 function actualizar() {
   let subtotal = 0;

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es-MX">
+<html lang="es-PE">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -14,6 +14,7 @@
     <form>
       <section>
         <label>Cliente o empresa<input required value="Estudio Nube"></label>
+        <label>Dirección<input autocomplete="street-address"></label>
         <h2>Productos y servicios</h2>
         <div id="partidas"></div>
         <button type="button" id="agregar">＋ Agregar concepto</button>
@@ -24,7 +25,7 @@
         <label>IVA (%)<input id="iva" type="number" required min="0" max="100" step="0.01" value="16"></label>
         <p>Impuesto <output id="impuesto"></output></p>
         <hr>
-        Total en MXN
+        Total en soles (PEN)
         <output id="total" aria-live="polite"></output>
         <button>Imprimir cotización</button>
       </aside>
@@ -34,7 +35,7 @@
     <div class="fila">
       <label>Concepto<input required maxlength="36"></label>
       <label>Cantidad<input type="number" required min="1" max="9999"></label>
-      <label>Precio unitario<input type="number" required min="0" max="9999999" step="0.01"></label>
+      <label>Precio unitario (S/)<input type="number" required min="0" max="9999999" step="0.01"></label>
       <button type="button" aria-label="Eliminar concepto">×</button>
     </div>
   </template>
